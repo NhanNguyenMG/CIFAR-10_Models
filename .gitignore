@@ -1,0 +1,11 @@
+# Large model checkpoints & datasets (keep locally or on Drive, do not push to GitHub)
+*.pth
+*.pt
+data/
+
+# Credentials & local environments
+kaggle.json
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+desktop.ini
